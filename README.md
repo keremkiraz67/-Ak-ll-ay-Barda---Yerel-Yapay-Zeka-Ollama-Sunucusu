@@ -10,9 +10,8 @@ Bir dönemin efsanevi tarayıcı oyunu Akıllı Çay Bardağı, orijinal sunucul
 1. Bilgisayarınıza veya cihazınıza Ollama kurun ve uygun bir Türkçe destekli model indirin (Örn: ollama run gemma4:12b veya cihazınıza uygun daha hafif bir model).
 2. Bu depodaki ollama_server.py dosyasını indirin.
 3. Oyunun orijinal oyun dosyalarını (.swf ve video klasörleri) ilgili dizine yerleştirin.
-4. Sunucuyu başlatın:bash
+4. Sunucuyu başlatın:
 python ollama_server.py
-Use code with caution.
 5. Tarayıcınızdan http://localhost:8000 adresine giderek oynamaya başlayın! 
  Yasal Uyarı ve Telif Hakkı Bildirimi (Disclaimer)
 • Bu proje tamamen ticari olmayan, hayran yapımı (fan-made) bir arşivleme ve yazılım geliştirme çalışmasıdır.
