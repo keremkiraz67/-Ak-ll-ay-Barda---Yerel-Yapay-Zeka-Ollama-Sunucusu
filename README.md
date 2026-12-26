@@ -8,7 +8,7 @@ Bir dönemin efsanevi tarayıcı oyunu Akıllı Çay Bardağı, orijinal sunucul
 • Ruffle Desteği: Modern tarayıcılarda Flash Player olmadan Ruffle emülatörü üzerinden sorunsuz oynanabilir.
 • Tek Dosya Kurulum: Sadece Python standart kütüphanelerini kullanır, ekstra paket kurulumu gerektirmez.
 1. Bilgisayarınıza veya cihazınıza Ollama kurun ve uygun bir Türkçe destekli model indirin (Örn: ollama run gemma4:12b veya cihazınıza uygun daha hafif bir model).
-2. Bu depodaki ollama_server.py dosyasını indirin.
+2. Bu depodaki server.py dosyasını indirin.
 3. Oyunun orijinal oyun dosyalarını (.swf ve video klasörleri) ilgili dizine yerleştirin.
 4. Sunucuyu başlatın:
 python ollama_server.py
